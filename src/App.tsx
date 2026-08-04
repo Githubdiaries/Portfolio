@@ -13,7 +13,8 @@ import {
   Trophy, 
   ArrowRight,
   MapPin,
-  Sparkles
+  Sparkles,
+  FileText
 } from "lucide-react";
 
 // --- Types ---
@@ -137,11 +138,11 @@ const MILESTONES: Milestone[] = [
 
 // --- Components ---
 
-const SleekCard: React.FC<{ children: React.ReactNode, className?: string, onClick?: () => void }> = ({ children, className, onClick }) => (
+const SleekCard: React.FC<{ children: React.ReactNode, className?: string, onClick?: () => void }> = ({ children, className = "", onClick }) => (
   <motion.div
-    whileHover={{ y: -4 }}
+    whileHover={onClick ? { y: -4 } : undefined}
     onClick={onClick}
-    className={`sleek-card ${onClick ? 'cursor-pointer hover:border-google-gray-300' : ''} ${className}`}
+    className={`sleek-card ${onClick ? 'cursor-pointer hover:shadow-md hover:border-google-gray-300' : ''} ${className}`}
   >
     {children}
   </motion.div>
@@ -264,7 +265,7 @@ export default function App() {
           <h2 className="label-caps">Experience</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {EXPERIENCES.map((exp, i) => (
-              <SleekCard key={exp.company} className="border-l-4 border-l-google-blue">
+              <SleekCard key={exp.company}>
                 <div className="space-y-4">
                   <div className="flex justify-between items-start">
                     <span className="text-[11px] font-bold text-google-blue bg-google-blue/5 px-2 py-1 rounded-md uppercase tracking-widest">{exp.period}</span>

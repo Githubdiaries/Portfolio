@@ -31,7 +31,7 @@
 
 @layer components {
   .sleek-card {
-    @apply bg-white p-6 rounded-2xl border border-google-gray-200 shadow-sm transition-all duration-300 hover:shadow-md hover:border-google-gray-300;
+    @apply bg-white p-6 rounded-2xl border border-google-gray-200 shadow-sm transition-all duration-300;
   }
 
   .label-caps {

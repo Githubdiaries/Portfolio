@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { 
   Github, 
@@ -102,7 +102,7 @@ const SKILLS = [
 const AIBYHER_DRIVE_URL = "https://drive.google.com/drive/u/1/folders/1V4vXHAC9TzPdqJFJixguIovfQF6ub8BD";
 const AIWS_DRIVE_URL = "https://drive.google.com/drive/u/1/folders/1vEi58hIy2VJxu_wETNxbJxbyAakKPFyh";
 const KSUM_DRIVE_URL = "https://drive.google.com/drive/u/1/folders/1KIWBIBXCSqggfrOsnDBt8aTxNBY3hZ4N";
-const RESUME_DRIVE_URL = "https://drive.google.com/drive/u/1/folders/1qKXzLu9CjwOHDPqbxAb_XPdZBYCR4tDc";
+const RESUME_DRIVE_URL = "https://drive.google.com/file/d/1jClElB2x95fhWKIIqaghNuU6dgTOzsJ3/view?usp=drive_link";
 
 interface Milestone {
   title: string;
@@ -339,7 +339,7 @@ export default function App() {
               href={RESUME_DRIVE_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-google-blue transition-colors"
+              className="hover:text-google-blue transition-colors uppercase"
             >
               Resume
             </a>

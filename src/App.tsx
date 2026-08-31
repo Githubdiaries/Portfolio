@@ -328,7 +328,7 @@ export default function App() {
           <span>© 2026 Aksa Susan Abraham</span>
           <div className="flex gap-10">
             <a 
-              href="https://www.canva.com/design/DAG20rKewK4/3o2B04a_m69Y71mQO3vW1A/view?utm_content=DAG20rKewK4&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=he195724128" 
+              href="https://drive.google.com/file/d/1jClElB2x95fhWKIIqaghNuU6dgTOzsJ3/view?usp=drive_link" 
               target="_blank" 
               rel="noopener noreferrer" 
               className="hover:text-google-blue transition-colors uppercase"

@@ -4,7 +4,6 @@ import {
   Github, 
   Linkedin, 
   Mail, 
-  ExternalLink, 
   Code2, 
   Cpu, 
   Globe, 
@@ -12,8 +11,7 @@ import {
   Terminal, 
   Trophy, 
   ArrowRight,
-  MapPin,
-  FileText
+  MapPin
 } from "lucide-react";
 
 // --- Types ---
@@ -187,15 +185,6 @@ export default function App() {
               </a>
               <a href="mailto:aksasusan1904@gmail.com" className="p-2.5 bg-white border border-google-gray-200 rounded-xl hover:border-google-gray-300 hover:text-google-blue transition-all shadow-xs" title="Email Aksa">
                 <Mail className="w-5 h-5" />
-              </a>
-              <a 
-                href="https://www.canva.com/design/DAG20rKewK4/3o2B04a_m69Y71mQO3vW1A/view?utm_content=DAG20rKewK4&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=he195724128" 
-                target="_blank" 
-                rel="noopener noreferrer" 
-                className="p-2.5 bg-white border border-google-gray-200 rounded-xl hover:border-google-gray-300 hover:text-google-blue transition-all shadow-xs" 
-                title="View Resume"
-              >
-                <FileText className="w-5 h-5" />
               </a>
             </div>
           </div>

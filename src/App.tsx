@@ -74,10 +74,11 @@ const PROJECTS: Project[] = [
     rotation: 1,
   },
   {
-    title: "Kernel-Eye",
-    description: "A real-time system monitoring solution using Grafana and Node Exporter with one-command deployment.",
-    tags: ["DevOps", "Monitoring", "Grafana", "Node Exporter"],
-    github: "https://github.com/Githubdiaries/Kernel-Eye",
+    title: "GrammarPal",
+    description: "An interactive grammar learning platform designed for young learners to understand and practice grammar concepts through engaging activities.",
+    tags: ["React", "TypeScript", "EdTech", "Vite"],
+    github: "https://github.com/Githubdiaries/grammarpal-vite",
+    live: "https://grammarpal-vite.vercel.app/",
     rotation: 1.2,
   }
 ];

@@ -43,20 +43,20 @@ const PROJECTS: Project[] = [
     rotation: -1,
   },
   {
+    title: "Marque",
+    description: "A digital automotive register designed like a print magazine, featuring editorial spec sheets, curated vehicle collections, and dynamic layouts.",
+    tags: ["React", "TypeScript", "Automotive", "Editorial", "Web App"],
+    github: "https://github.com/Githubdiaries/sunny-drift",
+    live: "https://marque-virid.vercel.app/",
+    rotation: 0.9,
+  },
+  {
     title: "Sola",
     description: "A GIS-based solar site discovery platform that helps identify suitable locations for solar energy planning.",
     tags: ["TypeScript", "React", "GIS / mapping", "CSS"],
     github: "https://github.com/Githubdiaries/Sola",
     live: "https://solaa.vercel.app/",
     rotation: 1.2,
-  },
-  {
-    title: "Ctrl-F",
-    description: "A lifelong personal memory search engine ('Ctrl+F for your brain') to capture, index, and instantly search information.",
-    tags: ["Python", "Search Engine", "FastAPI", "AI"],
-    github: "https://github.com/Githubdiaries/Ctrl-F",
-    live: "https://ctrl-f.ai.studio/",
-    rotation: -0.8,
   },
   {
     title: "Indica",

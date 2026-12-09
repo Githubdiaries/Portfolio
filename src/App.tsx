@@ -34,10 +34,17 @@ interface Experience {
 
 // --- Data ---
 const PROJECTS: Project[] = [
+    {
+    title: "Kernel-Eye",
+    description: "A real-time CPU and memory monitoring system.",
+    tags: ["Node Exporter", "Docker Decompose", "Prometheus", "Grafana"],
+    github: "https://github.com/Githubdiaries/Kernel-Eye",
+    rotation: 1,
+  },
   {
     title: "My Creta",
     description: "An interactive automotive showcase and digital configuration web platform for the Creta SUV, featuring model specifications, trim exploration, and dynamic UI.",
-    tags: ["React", "JavaScript", "Automotive", "Web App", "UI/UX"],
+    tags: ["React", "TypeScript", "React.js", "TypeScript","Tailwind CSS","Vite" , "Node.js" ,"Express.js"],
     github: "https://github.com/Githubdiaries/my-creta",
     live: "https://my-creta.onrender.com/",
     rotation: -1,
@@ -45,7 +52,7 @@ const PROJECTS: Project[] = [
   {
     title: "Marque",
     description: "A digital automotive register designed like a print magazine, featuring editorial spec sheets, curated vehicle collections, and dynamic layouts.",
-    tags: ["React", "TypeScript", "Automotive", "Editorial", "Web App"],
+    tags: ["React", "TypeScript", "TanStack Start", "TanStack Router", "Tailwind CSS", "Vite"],
     github: "https://github.com/Githubdiaries/sunny-drift",
     live: "https://marque-virid.vercel.app/",
     rotation: 0.9,
@@ -53,7 +60,7 @@ const PROJECTS: Project[] = [
   {
     title: "Sola",
     description: "A GIS-based solar site discovery platform that helps identify suitable locations for solar energy planning.",
-    tags: ["TypeScript", "React", "GIS / mapping", "CSS"],
+    tags: ["Next.js", "MapLibre GL JS ", "PostgreSQL "],
     github: "https://github.com/Githubdiaries/Sola",
     live: "https://solaa.vercel.app/",
     rotation: 1.2,
@@ -65,13 +72,6 @@ const PROJECTS: Project[] = [
     github: "https://github.com/Githubdiaries/Indica",
     live: "https://indica-zekz.onrender.com/",
     rotation: -0.5,
-  },
-  {
-    title: "Hamp-Forca",
-    description: "A forecasting project for gift hamper demand using market data and prediction workflows.",
-    tags: ["Python", "Forecasting", "Machine Learning"],
-    github: "https://github.com/Githubdiaries/hamp-forca",
-    rotation: 1,
   },
   {
     title: "GrammarPal",

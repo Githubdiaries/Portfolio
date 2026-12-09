@@ -39,6 +39,7 @@ const PROJECTS: Project[] = [
     description: "A real-time CPU and memory monitoring system.",
     tags: ["Node Exporter", "Docker Decompose", "Prometheus", "Grafana"],
     github: "https://github.com/Githubdiaries/Kernel-Eye",
+    live : "https://contentmouse1538.grafana.net/public-dashboards/9b1c17f8291b41afab30b0a5af338dc7"
     rotation: 1,
   },
   {

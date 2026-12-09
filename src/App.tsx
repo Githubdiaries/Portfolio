@@ -169,7 +169,7 @@ export default function App() {
               Aksa Susan Abraham
             </motion.h1>
             <p className="text-[16px] md:text-[18px] font-medium text-google-gray-700 max-w-md">
-              A student and developer who loves building web apps and exploring AI.
+              A student developer who loves building at the intersection of software design frameworks and embedded hardware.
             </p>
           </div>
           <div className="flex flex-col items-start md:items-end gap-4">
@@ -194,7 +194,7 @@ export default function App() {
         {/* --- Intro --- */}
         <section className="max-w-3xl">
           <p className="text-[28px] md:text-[36px] font-display font-medium leading-[1.2] tracking-[-0.02em] text-google-gray-900">
-            I enjoy writing clean code, learning new tools, and <span className="text-google-blue">building simple solutions</span> for everyday problems.
+            I enjoy writing clean code, trying out new tools, and <span className="text-google-blue">building simple solutions .</span> 
           </p>
         </section>
 
@@ -329,7 +329,7 @@ export default function App() {
           <span>© 2026 Aksa Susan Abraham</span>
           <div className="flex gap-10">
             <a 
-              href="https://drive.google.com/file/d/1jClElB2x95fhWKIIqaghNuU6dgTOzsJ3/view?usp=drive_link" 
+              href="https://drive.google.com/file/d/1QkdZ_PU0aQXINhSYpNM0QmA2Pz-NmCGZ/view?usp=drive_link" 
               target="_blank" 
               rel="noopener noreferrer" 
               className="hover:text-google-blue transition-colors uppercase"
